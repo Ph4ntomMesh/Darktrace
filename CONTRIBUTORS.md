@@ -1,6 +1,5 @@
 # Contributors
 
-If your name is missing, edit only your own row and replace **Add your name** with the name you want displayed. Keep your GitHub username and email unchanged unless they are incorrect. GitHub's Contributors panel is based on recognized commits; adding a name here does not by itself add a profile to that panel.
 
 ## Team leaders
 
