@@ -27,7 +27,6 @@
 | Name | GitHub username | Email |
 | --- | --- | --- |
 | Nikhil Kalokhe | [Nickx8](https://github.com/Nickx8) | nikhilkalokhe50@gmail.com |
-| Add your name | [varunsahu258](https://github.com/varunsahu258) | varunsahu258@gmail.com |
 | Md Amir Ashraf | [Amir-Arks](https://github.com/Amir-Arks) | amirsheikh4747@gmail.com |
 
 ### Pod 3
